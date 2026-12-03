@@ -2,7 +2,7 @@
   "devDependencies": {
     "@internationalized/date": "^3.8.2",
     "@lucide/svelte": "^0.515.0",
-    "@tailwindcss/vite": "^4.1.11",
+    "@tailwindcss/vite": "^4.1.15",
     "@tanstack/table-core": "^8.21.3",
     "bits-ui": "^2.8.11",
     "clsx": "^2.1.1",
